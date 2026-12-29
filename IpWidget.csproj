@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net6.0-windows</TargetFramework>
+		<UseWPF>true</UseWPF>
+		<UseWindowsForms>true</UseWindowsForms>
+		<Nullable>enable</Nullable>
+		<StartupObject>IpWidget.App</StartupObject>
+		<RootNamespace>IpWidget</RootNamespace>
+		<AssemblyName>IpWidget</AssemblyName>
+
+		<!-- Метаданные сборки -->
+		<Title>IP Widget</Title>
+		<AssemblyTitle>IpWidget</AssemblyTitle>
+		<AssemblyDescription>Виджет для отображения IP адреса</AssemblyDescription>
+		<AssemblyCompany>Comptreel</AssemblyCompany>
+		<AssemblyProduct>IpWidget</AssemblyProduct>
+		<AssemblyCopyright>Copyright © 2024-2026 Comptreel</AssemblyCopyright>
+		<Authors>Comptreel</Authors>
+		<NeutralLanguage>ru</NeutralLanguage>
+
+		<!-- Версия 2.3: AssemblyVersion/FileVersion строго из 4 компонент -->
+		<Version>2.3.0</Version>
+		<AssemblyVersion>2.3.0.0</AssemblyVersion>
+		<FileVersion>2.3.0.0</FileVersion>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="System.Drawing.Common" Version="7.0.0" />
+	</ItemGroup>
+</Project>
